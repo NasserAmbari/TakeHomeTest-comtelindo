@@ -52,3 +52,7 @@ php artisan serve
 ```
 
 By default the app will be available at `http://127.0.0.1:8000`.
+
+## Running the Cron Job (billing:generate)
+
+The `billing:generate` Artisan command is responsible for automatically generating monthly invoices for active members. It runs through Laravel's **Task Scheduler**, which only requires a single cron entry on the server.
